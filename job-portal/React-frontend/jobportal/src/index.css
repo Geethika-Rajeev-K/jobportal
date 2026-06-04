@@ -1,0 +1,275 @@
+/* ListStyles.css - Warm Brownish-Pastel Theme */
+
+.list-container {
+  background: #FFFFFF;
+  border-radius: 16px;
+  border: 1px solid #E8D5C4;
+  overflow: hidden;
+}
+
+/* Header */
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 28px;
+  border-bottom: 1px solid #F0E8DF;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.list-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #5C3A1E;
+  margin: 0 0 4px 0;
+}
+
+.list-subtitle {
+  font-size: 13px;
+  color: #A89078;
+  margin: 0;
+}
+
+/* Add Button */
+.add-button {
+  background: #8B5E3C;
+  color: white;
+  border: none;
+  padding: 9px 20px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.add-button:hover {
+  background: #A8763E;
+  transform: translateY(-1px);
+}
+
+/* Search Bar */
+.search-bar {
+  display: flex;
+  gap: 14px;
+  padding: 18px 28px;
+  border-bottom: 1px solid #F0E8DF;
+  flex-wrap: wrap;
+  align-items: center;
+  background: #FDF8F0;
+}
+
+.search-wrapper {
+  flex: 1;
+  position: relative;
+  min-width: 220px;
+}
+
+.search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 14px;
+  color: #C4A88A;
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px 12px 10px 36px;
+  border: 1px solid #E8D5C4;
+  border-radius: 10px;
+  font-size: 14px;
+  transition: all 0.2s;
+  background: #FFFFFF;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #D4A574;
+  box-shadow: 0 0 0 3px rgba(212, 165, 116, 0.1);
+}
+
+.filter-select {
+  padding: 10px 14px;
+  border: 1px solid #E8D5C4;
+  border-radius: 10px;
+  font-size: 13px;
+  background: #FFFFFF;
+  cursor: pointer;
+  min-width: 120px;
+  color: #5C3A1E;
+}
+
+.filter-select:focus {
+  outline: none;
+  border-color: #D4A574;
+}
+
+.total-count {
+  padding: 6px 14px;
+  background: #F5EDE3;
+  border-radius: 20px;
+  font-size: 13px;
+  color: #8B5E3C;
+}
+
+/* Table */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+.data-table th {
+  text-align: left;
+  padding: 14px 20px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #A89078;
+  background: #FDF8F0;
+  border-bottom: 1px solid #E8D5C4;
+  letter-spacing: 0.3px;
+}
+
+.data-table td {
+  padding: 14px 20px;
+  font-size: 14px;
+  color: #5C3A1E;
+  border-bottom: 1px solid #F0E8DF;
+}
+
+.data-table tbody tr:hover {
+  background: #FDF8F0;
+}
+
+.name-cell {
+  font-weight: 500;
+  color: #5C3A1E;
+}
+
+/* Status Badges - Brownish Theme */
+.status {
+  display: inline-block;
+  padding: 4px 12px;
+  font-size: 11px;
+  font-weight: 600;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.status-active {
+  background: #E8D5C4;
+  color: #8B5E3C;
+}
+
+.status-inactive {
+  background: #F0E8DF;
+  color: #A89078;
+}
+
+.status-open {
+  background: #E8D5C4;
+  color: #8B5E3C;
+}
+
+.status-closed {
+  background: #F0E8DF;
+  color: #A89078;
+}
+
+.status-hired {
+  background: #E8D5C4;
+  color: #8B5E3C;
+}
+
+.status-rejected {
+  background: #F5E6D8;
+  color: #B97F5A;
+}
+
+.status-pending {
+  background: #F5EDE3;
+  color: #A8763E;
+}
+
+.status-approved {
+  background: #E8D5C4;
+  color: #8B5E3C;
+}
+
+/* View Link */
+.view-link {
+  color: #A8763E;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.view-link:hover {
+  text-decoration: underline;
+  color: #8B5E3C;
+}
+
+/* Loading & Empty States */
+.loading-cell,
+.empty-cell {
+  text-align: center;
+  padding: 48px !important;
+  color: #C4A88A;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .list-header {
+    padding: 16px 20px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .search-bar {
+    padding: 12px 20px;
+    flex-direction: column;
+  }
+  
+  .search-wrapper {
+    width: 100%;
+  }
+  
+  .filter-select {
+    width: 100%;
+  }
+  
+  .data-table th,
+  .data-table td {
+    padding: 10px 12px;
+  }
+  
+  .add-button {
+    width: 100%;
+  }
+}
+/* Unified Theme Variables */
+:root {
+  --primary-blue: #2563eb;
+  --primary-dark: #1d4ed8;
+  --gradient-start: #1e3c72;
+  --gradient-end: #2a5298;
+  --text-dark: #1a1f36;
+  --text-gray: #6b7280;
+  --text-light: #9ca3af;
+  --border-light: #f0f2f5;
+  --bg-gray: #f5f7fa;
+  --card-white: #ffffff;
+  --success-green: #10b981;
+  --warning-orange: #f59e0b;
+  --danger-red: #ef4444;
+  --info-blue: #3b82f6;
+}
